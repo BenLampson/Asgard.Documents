@@ -14,6 +14,8 @@ npm run verify
 
 `npm run build` creates a fully static site in `out/`. Serve that directory with any static web server with directory index support. No Worker, database, API key or AI backend is required.
 
+The build also normalizes Next.js segment-cache filenames produced on Windows so static navigation and prefetch requests resolve on the production server. Publish the complete `out/` directory, including its `__next.*.txt` files.
+
 ## Authoring
 
 Write matching Markdown files in `content/zh/{product}/` and `content/en/{product}/`, using the same filename. Frontmatter fields: `title`, `description`, `section`, `order`. Canonical URL: `/{locale}/{product}/docs/{slug}/`. Keep code, package versions, default values and security claims grounded in current source. Source links are included in each guide; private repository links need GitHub access.

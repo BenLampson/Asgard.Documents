@@ -85,6 +85,9 @@ test("all visible document pages load without runtime errors or overflow", async
 }) => {
   const errors: string[] = [];
   page.on("pageerror", (e) => errors.push(e.message));
+  page.on("console", (message) => {
+    if (message.type() === "error") errors.push(message.text());
+  });
   const docs = await (
     await page.request.get(base + "/search-index.json")
   ).json();
@@ -98,6 +101,7 @@ test("all visible document pages load without runtime errors or overflow", async
       doc.url,
     ).toBe(true);
   }
+  await page.waitForLoadState("networkidle");
   expect(errors).toEqual([]);
 });
 

@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "node scripts/dev.mjs",
-    "build": "node scripts/generate-assets.mjs && next build",
+    "build": "node scripts/generate-assets.mjs && next build && node scripts/normalize-export.mjs",
     "start": "node scripts/serve-preview.mjs",
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",
