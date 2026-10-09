@@ -1,17 +1,17 @@
-/* Active NEW / 01–04 + NEW / 07 desktop design. Archive styling is intentionally excluded. */
+/* One continuous realm behind the portal and product content. */
 .mk-page {
-  --mk-ink: #202127;
-  --mk-muted: #71737d;
-  --mk-rule: #dadce2;
+  --mk-ink: #f5f5f7;
+  --mk-muted: #b7bdc7;
+  --mk-rule: #c3cbd433;
   --mk-night: #18191e;
   --mk-coral: #ff927b;
   --mk-inverse: #f5f5f7;
-  --mk-grey: #f4f5f7;
+  --mk-grey: #18191ec7;
   --mk-display: "Manrope", "Noto Sans SC", sans-serif;
   --mk-body: "Noto Sans SC", "Manrope", sans-serif;
   --mk-mono: "IBM Plex Mono", monospace;
   color: var(--mk-ink);
-  background: #fff;
+  background: transparent;
   font-family: var(--mk-body);
   overflow-wrap: break-word;
 }
@@ -32,7 +32,7 @@
 }
 .mk-page a:focus-visible,
 .mk-page button:focus-visible {
-  outline: 2px solid #7e3a2c;
+  outline: 2px solid var(--mk-coral);
   outline-offset: 5px;
   border-radius: 3px;
 }
@@ -83,7 +83,7 @@
   padding: 0 24px;
   border-radius: 4px;
   background: var(--mk-coral);
-  color: var(--mk-ink) !important;
+  color: #202127 !important;
   font-size: 14px;
   font-weight: 600;
 }
@@ -98,11 +98,11 @@
   font-weight: 600;
 }
 
-/* Original Citadel / Bifrost artwork, with the active Pencil cover and veil settings. */
+/* The hero reveals the shared fixed background rather than an inset image. */
 .mk-portal-hero {
   position: relative;
-  min-height: 850px;
-  background: var(--mk-night);
+  min-height: max(850px, calc(100svh - 76px));
+  background: transparent;
   color: var(--mk-inverse);
   padding: 64px 80px 30px;
   display: flex;
@@ -154,7 +154,8 @@
   width: 100%;
   min-height: 126px;
   border: 1px solid #4a4b5380;
-  background: #1b1c22e8;
+  background: #151b23b3;
+  backdrop-filter: blur(12px);
   border-radius: 6px;
 }
 .mk-principle {
@@ -206,6 +207,7 @@
 }
 
 .mk-product-index {
+  background: #151b2399;
   display: grid;
   grid-template-columns: 352px minmax(0, 1fr);
   gap: 72px;
@@ -291,7 +293,7 @@
   border-radius: 5px;
 }
 .mk-evidence {
-  background: #fff;
+  background: #181e27d9;
   padding: 28px;
 }
 .mk-evidence > h3 {
@@ -328,7 +330,7 @@
 }
 .mk-workflow-preview {
   padding: 28px;
-  background: var(--mk-night);
+  background: #10151deb;
   color: var(--mk-inverse);
   min-width: 0;
 }
@@ -388,6 +390,7 @@
   font: 400 12px/1.7 var(--mk-mono);
 }
 .mk-task-section {
+  background: #151b2399;
   padding: 68px 80px;
 }
 .mk-task-section > h2 {
@@ -422,6 +425,7 @@
 }
 
 .mk-local-nav {
+  background: #151b23b3;
   min-height: 56px;
   display: flex;
   align-items: center;
@@ -453,7 +457,7 @@
   padding: 52px 80px 48px;
   display: flex;
   flex-direction: column;
-  background: var(--mk-night);
+  background: transparent;
   color: var(--mk-inverse);
 }
 .mk-product-statement {
@@ -510,33 +514,34 @@
   line-height: 1.25;
 }
 .mk-product-skills .mk-product-hero {
-  background: var(--mk-coral);
-  color: var(--mk-ink);
+  background: transparent;
+  color: var(--mk-inverse);
 }
 .mk-product-skills .mk-product-statement > .mk-eyebrow,
 .mk-product-skills .mk-domain-bands .mk-eyebrow {
-  color: var(--mk-ink);
+  color: var(--mk-coral);
 }
 .mk-product-skills .mk-product-statement h1 {
   line-height: 1.25;
 }
 .mk-product-skills .mk-product-intro {
-  color: #45302c;
+  color: #c5c6cf;
 }
 .mk-product-skills .mk-product-statement .mk-button {
-  background: var(--mk-night);
-  color: var(--mk-inverse) !important;
+  background: var(--mk-coral);
+  color: #202127 !important;
 }
 .mk-product-skills .mk-product-statement .mk-button:hover {
-  background: #303139;
+  background: #ffa08d;
 }
 .mk-product-skills .mk-product-hero a:focus-visible {
   outline-color: var(--mk-ink);
 }
 .mk-product-skills .mk-domain-bands {
-  border-color: #bd6559;
+  border-color: var(--mk-rule);
 }
 .mk-guide-index {
+  background: #151b23b3;
   display: grid;
   grid-template-columns: 472px minmax(0, 1fr);
   padding: 76px 80px;
@@ -622,6 +627,7 @@
   line-height: 1.8;
 }
 .mk-product-handoff {
+  background: #151b2399;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -1010,58 +1016,5 @@
     scroll-behavior: auto !important;
     animation: none !important;
     transition: none !important;
-  }
-}
-
-.mk-portal-hero,
-.mk-product-hero {
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
-}
-.mk-artwork {
-  object-fit: cover;
-  object-position: center;
-  z-index: -2;
-  pointer-events: none;
-}
-.mk-portal-hero::after,
-.mk-product-hero::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-}
-.mk-portal-hero::after {
-  background: linear-gradient(
-    90deg,
-    #18191ef0 0%,
-    #18191e70 53%,
-    #18191e00 100%
-  );
-}
-.mk-page[data-locale="en"] .mk-portal-hero::after {
-  background: linear-gradient(90deg, #18191ebb 0%, #18191e00 72%);
-}
-.mk-product-hero .mk-artwork {
-  opacity: 0.55;
-}
-.mk-product-hero::after {
-  background: linear-gradient(90deg, #18191ef2 0%, #18191e10 90%);
-}
-.mk-product-skills .mk-product-hero .mk-artwork {
-  opacity: 0.15;
-}
-.mk-product-skills .mk-product-hero::after {
-  background: linear-gradient(90deg, #ff927bee 0%, #ff927b80 90%);
-}
-@media (max-width: 600px) {
-  .mk-artwork {
-    object-position: 70% center;
-  }
-  .mk-portal-hero::after,
-  .mk-page[data-locale="en"] .mk-portal-hero::after {
-    background: linear-gradient(90deg, #18191ef0 0%, #18191e99 100%);
   }
 }

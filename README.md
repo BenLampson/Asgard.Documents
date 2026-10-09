@@ -36,6 +36,6 @@ Search works locally over the generated content index. Agent context is assemble
 
 The active BRAND / NEW / DOCS frames in `asgardDocument.pen` define the visual system. Archived frames are not implementation requirements. Technical guide content follows the current source repositories linked from each article.
 
-Artwork reconciled from `b5d50da1b2df1a87b5fac9413a327553c5c085c1`, which adds only `generated-2.png`; the Pen blob is unchanged. The original image is 1344 × 784 JPEG data despite its filename. The build copies its bytes unchanged to `public/generated-2.jpg`, ensuring a correct MIME type. Desktop cover, opacity and readability veils follow the active Pen frames; mobile adapts the crop and contrast. Faint guide lines and coordinate labels are baked into the supplied original, and have not been retouched.
+The original realm artwork in `generated-2.png` is preserved. Its cleaned derivative removes the baked-in coordinate labels and borders; the editable PNG and generation provenance are in `assets/asgard-realm.png` and `assets/asgard-realm.json`. The site uses `public/asgard-realm.webp` as one fixed background across landing pages and dark documentation readers. The original JPEG is still copied to `public/generated-2.jpg` during builds for archival continuity. The Norse-inspired vector mark in `public/asgard-mark.svg` and the matching favicon follow the active Pen branding with the `Asgard` wordmark.
 
 Repository publication and hosting deployment are separate actions. The static build does not deploy or modify the production server.

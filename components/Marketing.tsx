@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Image from "next/image";
 import { ArrowUpRight, Check, Copy } from "lucide-react";
 import {
   brands,
@@ -450,14 +449,6 @@ export function Portal({ locale }: { locale: Locale }) {
   return (
     <main className="mk-page mk-portal" data-locale={locale}>
       <section className="mk-portal-hero" aria-labelledby="portal-title">
-        <Image
-          className="mk-artwork"
-          src="/generated-2.jpg"
-          alt=""
-          fill
-          sizes="100vw"
-          priority
-        />
         <div className="mk-hero-statement">
           <p className="mk-eyebrow mk-hero-eyebrow">
             {zh
@@ -656,14 +647,6 @@ export function ProductHome({
         <ProductVersion product={product} locale={locale} />
       </nav>
       <section className="mk-product-hero" aria-labelledby="product-title">
-        <Image
-          className="mk-artwork"
-          src="/generated-2.jpg"
-          alt=""
-          fill
-          sizes="100vw"
-          priority
-        />
         <div className="mk-product-statement">
           <p className="mk-eyebrow">{copy.eyebrow}</p>
           <h1 id="product-title">{copy.headline[locale]}</h1>

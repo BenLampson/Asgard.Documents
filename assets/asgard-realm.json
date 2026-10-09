@@ -1,0 +1,10 @@
+{
+  "tool": "imagegen built-in",
+  "date": "2026-10-09",
+  "editTarget": "public/generated-2.jpg",
+  "source": "assets/asgard-realm.png",
+  "webAsset": "public/asgard-realm.webp",
+  "width": 1672,
+  "height": 941,
+  "prompt": "Use case: precise-object-edit. Input image 1 is the edit target: the current Asgard castle and Bifrost background. Produce a clean high-resolution wide cinematic website BACKGROUND ARTWORK, not a mockup. Keep the same majestic castle on the right, dense cloud sea, and glowing coral-gold bridge sweeping from the lower left into the castle gate. Preserve the architecture, dark graphite/blue-gray atmosphere and warm illuminated doorway. Remove ALL baked-in annotation text including x0780, x100, x1070, y620, y500, y400, y200 and any other letters/numbers. Remove the entire thin rectangular border around the right portion, including its vertical seam halfway through the image. Reconstruct natural clouds and sky seamlessly where lines and text were. Enlarge and refine the overall scene to a clean detailed 16:9 landscape, ideally 2560x1440 or larger. Castle remains commanding in the right half; left third stays atmospheric dark sky/clouds with enough calm space for white website text. The illustration must fill every edge with continuous scenery, with no inset picture boundary, no abrupt change of color or lighting across a vertical line. Polished mythic Asgard realm, powerful and majestic. No labels, no letters, no numbers, no axes, no rulers, no coordinates, no frames, no UI, no logos, no watermark. Output only the finished opaque background illustration."
+}

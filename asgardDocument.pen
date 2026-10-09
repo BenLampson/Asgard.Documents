@@ -3,6 +3,811 @@
   "children": [
     {
       "type": "frame",
+      "id": "Fqlcg",
+      "x": 0,
+      "y": -2570,
+      "name": "LOGO / 00 · Asgard · Symbol and brand applications",
+      "clip": true,
+      "width": 1440,
+      "fill": "$n-paper",
+      "layout": "vertical",
+      "gap": 32,
+      "padding": 56,
+      "children": [
+        {
+          "type": "text",
+          "id": "v5D6b",
+          "name": "Logo sheet eyebrow",
+          "fill": "$n-muted",
+          "content": "Asgard / Brand symbol & wordmark",
+          "fontFamily": "$n-mono",
+          "fontSize": 11,
+          "fontWeight": "normal",
+          "letterSpacing": 0.8
+        },
+        {
+          "type": "text",
+          "id": "h1zUh",
+          "name": "Logo sheet title",
+          "fill": "$n-ink",
+          "content": "The realm of the gods.",
+          "fontFamily": "$n-display",
+          "fontSize": 42,
+          "fontWeight": "600",
+          "letterSpacing": -1.5
+        },
+        {
+          "type": "text",
+          "id": "j4HDzl",
+          "name": "Logo sheet rationale",
+          "fill": "$n-muted",
+          "textGrowth": "fixed-width",
+          "width": "fill_container",
+          "content": "A monumental, rune-inspired emblem of the divine stronghold.\nA rising summit, armored shoulders, and an open gateway give Asgard a commanding Norse identity.",
+          "lineHeight": 1.8,
+          "fontFamily": "$n-display",
+          "fontSize": 16,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "kqd8S",
+          "name": "Logo sheet / Master mark stage",
+          "width": "fill_container",
+          "height": 410,
+          "fill": "$n-night",
+          "cornerRadius": 5,
+          "gap": 90,
+          "padding": 60,
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "Eqr6S",
+              "name": "LOGO / Asgard · Divine stronghold · Master vector",
+              "reusable": true,
+              "clip": true,
+              "width": 240,
+              "height": 240,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "path",
+                  "id": "JNpaj",
+                  "x": 30,
+                  "y": 25.403696498054458,
+                  "name": "Asgard / Rune of the divine stronghold",
+                  "geometry": "M161.55 173.48999l-22.47-70.43999 10.86-6.42 12.24001-22.2-22.62001 9.51 0-3.21 33.33-14.07 12.06001-26.97c-20.07001 8.52-55.50001 23.07-60.36 24.72l0-16.08-11.76001-6.99-0.57001 11.1-5.78999-19.83-13.92-32.61-13.92 32.61-5.94 19.83-0.33-11.1-11.82 6.99 0 16.08c-4.86-1.65-40.32-16.2-60.39-24.72l12.03 26.97 33.42001 14.07 0 3.21-22.68001-9.6 12.15 22.23 11.04 6.48-22.65 70.47002-23.46 20.96997 84.90001 0-9.03002-16.53 0-78.35999 16.65001-15.21001 16.80001 15.21001 0 78.35999-9.03 16.53 84.75 0-23.49001-21z m-69-96.05999l-7.79999-9.66 7.79999-11.58 7.86 11.58-7.86 9.66z",
+                  "viewBox": [
+                    0,
+                    0,
+                    185.04,
+                    194.49
+                  ],
+                  "fill": "$n-coral",
+                  "width": 180,
+                  "height": 189.19260700389108
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "IuRKz",
+              "name": "Logo sheet / Brand name",
+              "width": 760,
+              "layout": "vertical",
+              "gap": 13,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "STZFe",
+                  "name": "Logo sheet wordmark",
+                  "fill": "$n-inverse",
+                  "content": "Asgard",
+                  "fontFamily": "$n-display",
+                  "fontSize": 68,
+                  "fontWeight": "800",
+                  "letterSpacing": -1.8
+                },
+                {
+                  "type": "text",
+                  "id": "x77Zs",
+                  "name": "Logo sheet AI definition",
+                  "fill": "#B7BAC6",
+                  "content": "MYTHIC ROOTS. AI-READY ENGINEERING.",
+                  "fontFamily": "$n-mono",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "letterSpacing": 1.8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "G53tk7",
+          "name": "Logo applications / Lockups",
+          "width": "fill_container",
+          "gap": 24,
+          "children": [
+            {
+              "type": "frame",
+              "id": "U89lwh",
+              "name": "Logo application / coral",
+              "width": "fill_container",
+              "height": 254,
+              "fill": "#FFFFFF",
+              "cornerRadius": 4,
+              "stroke": "$n-rule",
+              "strokeWidth": 1,
+              "layout": "vertical",
+              "gap": 20,
+              "padding": 24,
+              "justifyContent": "space_between",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "pX8pC",
+                  "name": "coral variant caption",
+                  "fill": "$n-muted",
+                  "content": "PRIMARY / CORAL",
+                  "fontFamily": "$n-zh",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "ILatS",
+                  "name": "Logo variant lockup / coral",
+                  "width": "fill_container",
+                  "height": 76,
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "nPWuo",
+                      "name": "Logo symbol slot / coral",
+                      "width": 64,
+                      "height": 64,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "id": "q7U0k4",
+                          "type": "ref",
+                          "ref": "Eqr6S",
+                          "name": "Asgard logo / $n-coral",
+                          "width": 64,
+                          "height": 64,
+                          "x": 0,
+                          "y": 0,
+                          "descendants": {
+                            "JNpaj": {
+                              "x": 8,
+                              "y": 6.774319066147855,
+                              "width": 48,
+                              "height": 50.451361867704286,
+                              "fill": "$n-coral"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "xe1P2",
+                      "name": "Logo variant wordmark / coral",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "C2qvH",
+                          "name": "coral wordmark",
+                          "fill": "#202127",
+                          "content": "Asgard",
+                          "fontFamily": "$n-display",
+                          "fontSize": 28,
+                          "fontWeight": "800",
+                          "letterSpacing": -0.7
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "Orvti",
+                  "name": "coral variant usage",
+                  "fill": "$n-muted",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Product introductions and light surfaces",
+                  "lineHeight": 1.7,
+                  "fontFamily": "$n-zh",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "QoBS2",
+              "name": "Logo application / inverse",
+              "width": "fill_container",
+              "height": 254,
+              "fill": "#18191E",
+              "cornerRadius": 4,
+              "stroke": "#18191E",
+              "strokeWidth": 1,
+              "layout": "vertical",
+              "gap": 20,
+              "padding": 24,
+              "justifyContent": "space_between",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "GMwrN",
+                  "name": "inverse variant caption",
+                  "fill": "#B7BAC6",
+                  "content": "INVERSE / WHITE",
+                  "fontFamily": "$n-zh",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "xQfvI",
+                  "name": "Logo variant lockup / inverse",
+                  "width": "fill_container",
+                  "height": 76,
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "jmSoU",
+                      "name": "Logo symbol slot / inverse",
+                      "width": 64,
+                      "height": 64,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "id": "QHPgV",
+                          "type": "ref",
+                          "ref": "Eqr6S",
+                          "name": "Asgard logo / $n-inverse",
+                          "width": 64,
+                          "height": 64,
+                          "x": 0,
+                          "y": 0,
+                          "descendants": {
+                            "JNpaj": {
+                              "x": 8,
+                              "y": 6.774319066147855,
+                              "width": 48,
+                              "height": 50.451361867704286,
+                              "fill": "$n-inverse"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "wudI8",
+                      "name": "Logo variant wordmark / inverse",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "SkX9A",
+                          "name": "inverse wordmark",
+                          "fill": "#FFFFFF",
+                          "content": "Asgard",
+                          "fontFamily": "$n-display",
+                          "fontSize": 28,
+                          "fontWeight": "800",
+                          "letterSpacing": -0.7
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "y8ID9q",
+                  "name": "inverse variant usage",
+                  "fill": "#B7BAC6",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Dark navigation, footers, and brand surfaces",
+                  "lineHeight": 1.7,
+                  "fontFamily": "$n-zh",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "T4pEj0",
+              "name": "Logo application / mono",
+              "width": "fill_container",
+              "height": 254,
+              "fill": "#F4F5F7",
+              "cornerRadius": 4,
+              "stroke": "#F4F5F7",
+              "strokeWidth": 1,
+              "layout": "vertical",
+              "gap": 20,
+              "padding": 24,
+              "justifyContent": "space_between",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "R4TZvl",
+                  "name": "mono variant caption",
+                  "fill": "$n-muted",
+                  "content": "MONOCHROME / INK",
+                  "fontFamily": "$n-zh",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "D2D4SZ",
+                  "name": "Logo variant lockup / mono",
+                  "width": "fill_container",
+                  "height": 76,
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "qWukn",
+                      "name": "Logo symbol slot / mono",
+                      "width": 64,
+                      "height": 64,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "id": "B07kM",
+                          "type": "ref",
+                          "ref": "Eqr6S",
+                          "name": "Asgard logo / $n-ink",
+                          "width": 64,
+                          "height": 64,
+                          "x": 0,
+                          "y": 0,
+                          "descendants": {
+                            "JNpaj": {
+                              "x": 8,
+                              "y": 6.774319066147855,
+                              "width": 48,
+                              "height": 50.451361867704286,
+                              "fill": "$n-ink"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "cGkCc",
+                      "name": "Logo variant wordmark / mono",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "emdIg",
+                          "name": "mono wordmark",
+                          "fill": "#202127",
+                          "content": "Asgard",
+                          "fontFamily": "$n-display",
+                          "fontSize": 28,
+                          "fontWeight": "800",
+                          "letterSpacing": -0.7
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "p4CjX",
+                  "name": "mono variant usage",
+                  "fill": "$n-muted",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Documentation, print, and limited-color use",
+                  "lineHeight": 1.7,
+                  "fontFamily": "$n-zh",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "vFeUe",
+          "name": "Logo applications / Small sizes and rules",
+          "width": "fill_container",
+          "stroke": "$n-rule",
+          "strokeWidth": {
+            "top": 1
+          },
+          "gap": 40,
+          "padding": [
+            28,
+            0,
+            0,
+            0
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "FFs4J",
+              "name": "Logo small size applications",
+              "width": 624,
+              "layout": "vertical",
+              "gap": 22,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "M7AC3",
+                  "name": "Logo small size title",
+                  "fill": "$n-ink",
+                  "content": "Forged for every scale.",
+                  "fontFamily": "$n-zh",
+                  "fontSize": 22,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "frame",
+                  "id": "HvBrD",
+                  "name": "Logo scale ladder",
+                  "width": "fill_container",
+                  "gap": 32,
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "aOKlU",
+                      "name": "Logo size 24",
+                      "width": 80,
+                      "layout": "vertical",
+                      "gap": 14,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "WuNM0",
+                          "name": "Logo small symbol slot 24",
+                          "width": 24,
+                          "height": 24,
+                          "layout": "none",
+                          "children": [
+                            {
+                              "id": "b4kAET",
+                              "type": "ref",
+                              "ref": "Eqr6S",
+                              "name": "Asgard logo / 24 px",
+                              "width": 24,
+                              "height": 24,
+                              "x": 0,
+                              "y": 0,
+                              "descendants": {
+                                "JNpaj": {
+                                  "x": 3,
+                                  "y": 2.540369649805446,
+                                  "width": 18,
+                                  "height": 18.91926070038911,
+                                  "fill": "$n-ink"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "r7huU",
+                          "name": "Logo small size label 24",
+                          "fill": "$n-muted",
+                          "content": "24 px",
+                          "fontFamily": "$n-mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Lp4mD",
+                      "name": "Logo size 32",
+                      "width": 80,
+                      "layout": "vertical",
+                      "gap": 14,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "qFptQ",
+                          "name": "Logo small symbol slot 32",
+                          "width": 32,
+                          "height": 32,
+                          "layout": "none",
+                          "children": [
+                            {
+                              "id": "J9qlxR",
+                              "type": "ref",
+                              "ref": "Eqr6S",
+                              "name": "Asgard logo / 32 px",
+                              "width": 32,
+                              "height": 32,
+                              "x": 0,
+                              "y": 0,
+                              "descendants": {
+                                "JNpaj": {
+                                  "x": 4,
+                                  "y": 3.3871595330739277,
+                                  "width": 24,
+                                  "height": 25.225680933852143,
+                                  "fill": "$n-ink"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "MWU31",
+                          "name": "Logo small size label 32",
+                          "fill": "$n-muted",
+                          "content": "32 px",
+                          "fontFamily": "$n-mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "TPWqM",
+                      "name": "Logo size 48",
+                      "width": 80,
+                      "layout": "vertical",
+                      "gap": 14,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "PACNC",
+                          "name": "Logo small symbol slot 48",
+                          "width": 48,
+                          "height": 48,
+                          "layout": "none",
+                          "children": [
+                            {
+                              "id": "lHFey",
+                              "type": "ref",
+                              "ref": "Eqr6S",
+                              "name": "Asgard logo / 48 px",
+                              "width": 48,
+                              "height": 48,
+                              "x": 0,
+                              "y": 0,
+                              "descendants": {
+                                "JNpaj": {
+                                  "x": 6,
+                                  "y": 5.080739299610892,
+                                  "width": 36,
+                                  "height": 37.83852140077822,
+                                  "fill": "$n-ink"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "aIaGy",
+                          "name": "Logo small size label 48",
+                          "fill": "$n-muted",
+                          "content": "48 px",
+                          "fontFamily": "$n-mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "d5pWJ",
+                      "name": "Logo size 64",
+                      "width": 80,
+                      "layout": "vertical",
+                      "gap": 14,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "d2IAYf",
+                          "name": "Logo small symbol slot 64",
+                          "width": 64,
+                          "height": 64,
+                          "layout": "none",
+                          "children": [
+                            {
+                              "id": "c2wZd5",
+                              "type": "ref",
+                              "ref": "Eqr6S",
+                              "name": "Asgard logo / 64 px",
+                              "width": 64,
+                              "height": 64,
+                              "x": 0,
+                              "y": 0,
+                              "descendants": {
+                                "JNpaj": {
+                                  "x": 8,
+                                  "y": 6.774319066147855,
+                                  "width": 48,
+                                  "height": 50.451361867704286,
+                                  "fill": "$n-ink"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "O1LZXB",
+                          "name": "Logo small size label 64",
+                          "fill": "$n-muted",
+                          "content": "64 px",
+                          "fontFamily": "$n-mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "A8d7bQ",
+                  "name": "Logo app icon samples",
+                  "width": "fill_container",
+                  "gap": 24,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "wmndB",
+                      "name": "Dark icon",
+                      "width": 64,
+                      "height": 64,
+                      "fill": "#18191E",
+                      "cornerRadius": 12,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "id": "AyOaO",
+                          "type": "ref",
+                          "ref": "Eqr6S",
+                          "name": "Asgard logo / Dark app icon",
+                          "width": 44,
+                          "height": 44,
+                          "x": 10,
+                          "y": 10,
+                          "descendants": {
+                            "JNpaj": {
+                              "x": 5.5,
+                              "y": 4.65734435797665,
+                              "width": 33,
+                              "height": 34.6853112840467,
+                              "fill": "$n-coral"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "z8iZgD",
+                      "name": "Coral icon",
+                      "width": 64,
+                      "height": 64,
+                      "fill": "#FF927B",
+                      "cornerRadius": 12,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "id": "wzzBS",
+                          "type": "ref",
+                          "ref": "Eqr6S",
+                          "name": "Asgard logo / Coral app icon",
+                          "width": 44,
+                          "height": 44,
+                          "x": 10,
+                          "y": 10,
+                          "descendants": {
+                            "JNpaj": {
+                              "x": 5.5,
+                              "y": 4.65734435797665,
+                              "width": 33,
+                              "height": 34.6853112840467,
+                              "fill": "$n-night"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "NMIVZ",
+                      "name": "Logo favicon purpose",
+                      "fill": "$n-muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Navigation · Favicon · Developer tools",
+                      "lineHeight": 1.8,
+                      "fontFamily": "$n-zh",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "TQSbj",
+              "name": "Logo usage rules",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "XP66a",
+                  "name": "Logo usage title",
+                  "fill": "$n-ink",
+                  "content": "Usage principles",
+                  "fontFamily": "$n-zh",
+                  "fontSize": 22,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "yFL34",
+                  "name": "Logo usage specifications",
+                  "fill": "$n-muted",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Keep clear space around the emblem.\nUse at 24 px or larger; navigation uses 36 px.\nUse coral, ink, or white as a single solid color.\nKeep the full silhouette and its proportions.\nUse Asgard for the wordmark; AI Ready remains supporting copy.",
+                  "lineHeight": 2,
+                  "fontFamily": "$n-zh",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
       "id": "mh0HB",
       "x": 0,
       "y": -950,
@@ -458,30 +1263,45 @@
             {
               "type": "frame",
               "id": "SnUsZ",
-              "name": "ASGARD / 阿斯加德 · Brand signature",
-              "layout": "vertical",
+              "name": "LOGO / Asgard · Navigation lockup",
+              "gap": 12,
+              "alignItems": "center",
               "children": [
                 {
-                  "type": "text",
-                  "id": "nsZN0",
-                  "name": "Asgard wordmark",
-                  "fill": "$n-inverse",
-                  "content": "ASGARD",
-                  "fontFamily": "$n-display",
-                  "fontSize": 21,
-                  "fontWeight": "800",
-                  "letterSpacing": 2
+                  "id": "cjifO",
+                  "type": "ref",
+                  "ref": "Eqr6S",
+                  "name": "Asgard / Navigation symbol",
+                  "width": 36,
+                  "height": 36,
+                  "descendants": {
+                    "JNpaj": {
+                      "x": 4.5,
+                      "y": 3.8105544747081685,
+                      "width": 27,
+                      "height": 28.37889105058366,
+                      "fill": "$n-coral"
+                    }
+                  }
                 },
                 {
-                  "type": "text",
-                  "id": "Bf5kx",
-                  "name": "Asgard Chinese identity",
-                  "fill": "$n-coral",
-                  "content": "阿斯加德",
-                  "fontFamily": "$n-zh",
-                  "fontSize": 9,
-                  "fontWeight": "normal",
-                  "letterSpacing": 3
+                  "type": "frame",
+                  "id": "qMjFl",
+                  "name": "Asgard / English wordmark",
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "nsZN0",
+                      "name": "Asgard wordmark",
+                      "fill": "$n-inverse",
+                      "content": "Asgard",
+                      "fontFamily": "$n-display",
+                      "fontSize": 23,
+                      "fontWeight": "800",
+                      "letterSpacing": -0.6
+                    }
+                  ]
                 }
               ]
             },
@@ -1955,15 +2775,41 @@
               "alignItems": "center",
               "children": [
                 {
-                  "type": "text",
-                  "id": "bIMLd",
-                  "name": "NEW footer brand",
-                  "fill": "$n-inverse",
-                  "content": "ASGARD",
-                  "fontFamily": "$n-display",
-                  "fontSize": 42,
-                  "fontWeight": "800",
-                  "letterSpacing": 3
+                  "type": "frame",
+                  "id": "H7g9ZN",
+                  "name": "LOGO / Asgard · Footer lockup",
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "id": "tKfv0",
+                      "type": "ref",
+                      "ref": "Eqr6S",
+                      "name": "Asgard / Footer symbol",
+                      "width": 64,
+                      "height": 64,
+                      "descendants": {
+                        "JNpaj": {
+                          "x": 8,
+                          "y": 6.774319066147855,
+                          "width": 48,
+                          "height": 50.451361867704286,
+                          "fill": "$n-coral"
+                        }
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "id": "bIMLd",
+                      "name": "NEW footer brand",
+                      "fill": "$n-inverse",
+                      "content": "Asgard",
+                      "fontFamily": "$n-display",
+                      "fontSize": 42,
+                      "fontWeight": "800",
+                      "letterSpacing": -0.8
+                    }
+                  ]
                 },
                 {
                   "type": "text",

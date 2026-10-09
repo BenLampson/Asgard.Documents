@@ -8,6 +8,7 @@ import "@fontsource/noto-sans-sc/500.css";
 import "@fontsource/noto-sans-sc/600.css";
 import "@fontsource/ibm-plex-mono/400.css";
 import "@/app/globals.css";
+import { SiteBackground } from "@/components/SiteBackground";
 export const metadata = {
   icons: { icon: "/favicon.svg" },
   title: { default: "Asgard · 阿斯加德", template: "%s · Asgard" },
@@ -24,7 +25,10 @@ export default async function RootLayout({
   const { locale } = await params;
   return (
     <html lang={locale === "en" ? "en" : "zh-CN"}>
-      <body>{children}</body>
+      <body>
+        <SiteBackground />
+        {children}
+      </body>
     </html>
   );
 }
