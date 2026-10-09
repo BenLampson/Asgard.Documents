@@ -84,6 +84,8 @@ Swagger is available at `/swagger` with the supplied host settings. Use an **Acc
 
 ## Add your first application
 
+Follow the [application integration guide](/en/heimdall/docs/application-integration/) from client registration through browser callbacks, UserInfo and an independent API. It includes complete client code, resource-server configuration, expected results and troubleshooting.
+
 For a tenant application, create or enable the application relationship and a public OIDC client inside the tenant. Register exact callback URLs and the frontend Origin. Configure your OIDC client library with the tenant authority, the registered client ID, `response_type: 'code'`, and the required scopes. Let the library perform Discovery, S256 PKCE, `state`, and callback validation.
 
 Use `https://idp.example.com/{tenantId}` for a tenant client, rather than the platform authority. If the application calls a separate API, follow the [resource audience procedure](/en/heimdall/docs/security/) before treating login as successful API integration.

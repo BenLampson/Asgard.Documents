@@ -84,6 +84,8 @@ npm run dev
 
 ## 接入第一个业务应用
 
+要完成从客户端注册到前端回调、UserInfo 和独立 API 的整条链路，按[业务应用接入指南](/zh/heimdall/docs/application-integration/)操作。该指南给出完整客户端代码、资源服务配置、请求结果与排错。
+
 租户应用需要先创建或启用应用绑定，再在租户内注册 public OIDC client。登记精确回调地址和前端 Origin。在 OIDC 客户端库中配置租户 Authority、已注册的 Client ID、`response_type: 'code'` 和所需 Scope，由库处理 Discovery、S256 PKCE、`state` 和回调校验。
 
 租户客户端使用 `https://idp.example.com/{tenantId}`，不能沿用平台 Authority。应用需要调用独立 API 时，先完成[资源 Audience 配置](/zh/heimdall/docs/security/)，不能仅以登录成功判断 API 接入完成。
