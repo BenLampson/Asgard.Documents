@@ -12,16 +12,20 @@ Define durability, idempotency, and tenant scope before choosing infrastructure.
 Configure FreeSql through `database.enabled`, `database.provider`, and `database.connectionString`. Select a provider actually referenced and tested by your project; names mentioned by a configuration type do not prove every driver is installed in your deployment.
 
 - Access data through repositories rather than ORM calls in controllers
-- Use `AbsAsgardRepositoryBase<TEntity, TKey>` for shared CRUD, caching, and tenant checks; verify constructor signatures in source
+- Use `AbsAsgardRepositoryBase<TEntity, TKey>` for shared CRUD, caching, and tenant checks; inject `IFreeSql`, `IAsgardCache`, `ILogger<TRepository>` and `IAsgardRepositoryContext`
 - Mark convention-based registrations with `[Repository]` and `[Service]`, and ensure the corresponding scan or plugin convention actually runs
 - Choose the appropriate base for ordinary, tenant-owned, or tenant-user data
 - Direct ORM writes, bulk SQL, and writes from another application need their own cache-invalidation and business-rule handling
 
 Do not resolve database-dependent services when the module is disabled. Test invalid settings and missing connections; a running process is not evidence that the database is usable.
 
+To build an application directly, follow the [complete CRUD API](/en/asgard/docs/api-development/) through SQLite configuration, table creation, repository, service and Controller files. It includes HTTP requests, responses and troubleshooting, so you do not have to assemble an application from this overview's concepts.
+
 ## Redis business cache
 
 The current business-cache contract is `IAsgardCache`, exposed by the standard host through `AbsAsgardContext.Cache`. Enabled caching uses Redis. Disabled caching uses a null implementation, so application behavior must still work from its real data source.
+
+See [practical caching](/en/asgard/docs/cache/) for configuration, source reads, write invalidation and Redis failure handling.
 
 ```csharp
 var cache = context.Cache;

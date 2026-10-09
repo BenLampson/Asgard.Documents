@@ -7,6 +7,8 @@ section: "Development"
 
 `config/app.yaml` is the application configuration entry point. Start with the dependency-free [quick start](/en/asgard/docs/quick-start/), then enable one module at a time. The examples here are fragments to merge; do not repeat the `host` root in one YAML document.
 
+For a complete runnable configuration, use the [SQLite CRUD application](/en/asgard/docs/api-development/). For Redis configuration together with business reads and writes, use [practical caching](/en/asgard/docs/cache/). This page explains loading and module boundaries; the focused guides supply end-to-end operations.
+
 ## Loading order
 
 Later sources override earlier values:

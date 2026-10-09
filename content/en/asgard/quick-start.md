@@ -1,24 +1,23 @@
 ---
 title: "Run your first API"
-description: "Create a minimal plugin, service, controller, and response using current source"
+description: "Install the NuGet package and create a minimal plugin, service, controller and unified response"
 order: 20
 section: "Getting started"
 ---
 
-This application listens only on the local machine and needs no database, Redis, or RabbitMQ. Install .NET SDK 10.0.401 and Git, and obtain access to the Asgard repository. Project references use the current source without assuming NuGet publication status.
+This application listens only on the local machine and needs no database, Redis or RabbitMQ. Install .NET SDK 10.0.401 and have network access to NuGet. Use the publicly released `Asgard.PluginSdk` **6.0.2** without cloning or reading framework source.
 
-## 1. Create adjacent projects
+## 1. Create the application and install the package
 
 Run in an empty working directory:
 
 ```bash
-git clone https://github.com/BenLampson/Asgard.git
 dotnet new web -n MyAsgardApp --framework net10.0
 cd MyAsgardApp
-dotnet add reference ../Asgard/src/Plugins/Asgard.PluginSdk/Asgard.PluginSdk.csproj
+dotnet add package Asgard.PluginSdk --version 6.0.2
 ```
 
-`Asgard` and `MyAsgardApp` should share a parent directory. If you already have a source checkout, create the application and adjust the reference instead of overwriting your work.
+The package brings in the standard host and framework dependencies transitively. Framework maintainers can use a project reference instead; ordinary applications use the installation command above.
 
 ## 2. Add configuration
 
@@ -208,11 +207,13 @@ The shortcut includes exception handling and HTTPS redirection. This local examp
 - Missing controller in Swagger: confirm the controller is public, inherits `BaseController`, and the built-in plugin is registered
 - Adding a database: configure persistence and repositories before enabling dependent business features; changing the switch alone is insufficient
 
-Continue with [host and plugin architecture](/en/asgard/docs/architecture/) and [configuration](/en/asgard/docs/configuration/).
+Continue with the [complete CRUD API](/en/asgard/docs/api-development/) for persistence and business operations, or read [host and plugin architecture](/en/asgard/docs/architecture/) and [configuration](/en/asgard/docs/configuration/).
 
 ## Source references
 
 These links point to the implementation. Repository access is required to open the source.
+
+Installation uses the [public Asgard.PluginSdk 6.0.2 NuGet package](https://www.nuget.org/packages/Asgard.PluginSdk/6.0.2). Package restore, compilation, the status API, Swagger and all three health endpoints were checked in this change. Source links below support further verification.
 
 - [PluginBase lifecycle and version](https://github.com/BenLampson/Asgard/blob/7fff18e7f2517aa03d416f70cb452cc616e6c386/src/Common/Asgard.Core/Plugin/PluginBase.cs)
 - [Plugin startup helper](https://github.com/BenLampson/Asgard/blob/7fff18e7f2517aa03d416f70cb452cc616e6c386/src/Plugins/Asgard.PluginSdk/PluginWebAppDefaults.cs)

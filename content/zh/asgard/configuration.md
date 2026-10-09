@@ -7,6 +7,8 @@ section: "开发指南"
 
 `config/app.yaml` 是应用配置入口。先从[快速开始](/zh/asgard/docs/quick-start/)的无外部依赖配置运行，再逐个启用模块。配置示例是需要合并的片段，不要在同一 YAML 文档重复定义多个 `host` 根节点。
 
+需要完整可运行配置时，使用[SQLite CRUD 应用](/zh/asgard/docs/api-development/)；需要把 Redis 配置与业务读写一起接入，使用[缓存实战](/zh/asgard/docs/cache/)。这篇说明配置加载与模块边界，专题指南负责完整操作过程。
+
 ## 加载顺序
 
 后加入的配置覆盖前面的值：

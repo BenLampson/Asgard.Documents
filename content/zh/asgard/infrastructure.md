@@ -12,16 +12,20 @@ section: "开发指南"
 通过 `database.enabled`、`database.provider` 与 `database.connectionString` 配置 FreeSql。只选择当前项目实际引用并验证的提供程序；配置类型列出的名称不等于你的部署已经安装所有驱动。
 
 - 数据通过 Repository 访问，Controller 不直接操作 ORM
-- 需要统一 CRUD、缓存和租户检查时使用 `AbsAsgardRepositoryBase<TEntity, TKey>`，构造签名以源码为准
+- 需要统一 CRUD、缓存和租户检查时使用 `AbsAsgardRepositoryBase<TEntity, TKey>`，构造依赖为 `IFreeSql`、`IAsgardCache`、`ILogger<TRepository>`、`IAsgardRepositoryContext`
 - 用 `[Repository]`、`[Service]` 标记约定注册目标，并确认实际执行了对应扫描或插件约定
 - 普通实体、租户实体与租户用户数据实体分别使用合适的基类
 - ORM 的直接写入、批量 SQL 或其他应用写入，必须自行处理相应缓存失效与业务规则
 
 数据库模块关闭时，不要解析依赖数据库的服务。以错误输入和缺失连接测试启动路径，不能把“进程已运行”当作数据库可用证明。
 
+要直接构建应用，按[完整 CRUD API](/zh/asgard/docs/api-development/)逐文件完成 SQLite 配置、建表、仓储、业务服务和 Controller。该指南包含 HTTP 请求、响应和排错，无需自行拼接这篇概览中的概念。
+
 ## Redis 业务缓存
 
 当前业务缓存契约为 `IAsgardCache`，标准宿主通过 `AbsAsgardContext.Cache` 暴露它。启用时只使用 Redis；关闭时注册空缓存，业务必须仍能从真实数据源获得结果。
+
+完整配置、缓存回源、写后失效和 Redis 故障处理见[缓存实战](/zh/asgard/docs/cache/)。
 
 ```csharp
 var cache = context.Cache;

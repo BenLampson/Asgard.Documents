@@ -1,24 +1,23 @@
 ---
 title: "运行第一个 API"
-description: "用当前源码创建含插件、服务、Controller 与统一响应的最小应用"
+description: "安装 NuGet 包，创建含插件、服务、Controller 与统一响应的最小应用"
 order: 20
 section: "入门"
 ---
 
-本例创建仅监听本机的 API，不连接数据库、Redis 或 RabbitMQ。需要 .NET SDK 10.0.401、Git，以及 Asgard 源码访问权限。使用项目引用，可以明确采用当前源码，而不预设 NuGet 发布状态。
+本例创建仅监听本机的 API，不连接数据库、Redis 或 RabbitMQ。需要 .NET SDK 10.0.401 和 NuGet 网络访问。使用公开发布的 `Asgard.PluginSdk` **6.0.2**，不需要克隆或阅读框架源码。
 
-## 1. 创建相邻项目
+## 1. 创建应用并安装包
 
 在空工作目录执行：
 
 ```bash
-git clone https://github.com/BenLampson/Asgard.git
 dotnet new web -n MyAsgardApp --framework net10.0
 cd MyAsgardApp
-dotnet add reference ../Asgard/src/Plugins/Asgard.PluginSdk/Asgard.PluginSdk.csproj
+dotnet add package Asgard.PluginSdk --version 6.0.2
 ```
 
-`Asgard` 与 `MyAsgardApp` 应位于同一父目录。已存在源码目录时直接创建应用并调整引用路径，不要覆盖自己的项目。
+包会传递引入标准宿主及框架依赖，不需要逐个猜测安装。维护框架源码的开发者可选择项目引用替代该包；普通应用沿用上面的安装命令。
 
 ## 2. 添加配置
 
@@ -208,11 +207,13 @@ dotnet run --no-launch-profile
 - Controller 没出现在 Swagger：确认 Controller 为公开类型、继承 `BaseController`，且内建插件已注册
 - 想启用数据库：先配置数据库与仓储，再启用相关业务；不要只修改开关
 
-下一步阅读[宿主与插件架构](/zh/asgard/docs/architecture/)和[配置](/zh/asgard/docs/configuration/)。
+下一步按[完整 CRUD API](/zh/asgard/docs/api-development/)接入数据库并实现业务读写，或阅读[宿主与插件架构](/zh/asgard/docs/architecture/)和[配置](/zh/asgard/docs/configuration/)。
 
 ## 源码依据
 
 以下链接指向对应实现；访问源码需要仓库权限。
+
+安装使用[公开 NuGet 包 Asgard.PluginSdk 6.0.2](https://www.nuget.org/packages/Asgard.PluginSdk/6.0.2)。本次已通过包恢复、编译、状态 API、Swagger 和三个健康端点核验；下面的源码链接仅用于进一步查证。
 
 - [PluginBase lifecycle and version](https://github.com/BenLampson/Asgard/blob/7fff18e7f2517aa03d416f70cb452cc616e6c386/src/Common/Asgard.Core/Plugin/PluginBase.cs)
 - [Plugin startup helper](https://github.com/BenLampson/Asgard/blob/7fff18e7f2517aa03d416f70cb452cc616e6c386/src/Plugins/Asgard.PluginSdk/PluginWebAppDefaults.cs)

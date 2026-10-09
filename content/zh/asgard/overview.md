@@ -10,6 +10,7 @@ Asgard 是基于 ASP.NET Core 的模块化应用框架。Yggdrasil 宿主负责�
 ## 从任务出发
 
 - 创建第一个 API：从[快速开始](/zh/asgard/docs/quick-start/)运行不依赖数据库、Redis 或 RabbitMQ 的应用
+- 完成业务读写：按[完整 CRUD API](/zh/asgard/docs/api-development/)接入 SQLite、仓储、服务和四种 HTTP 操作，再按[缓存实战](/zh/asgard/docs/cache/)设计回源与失效
 - 组织正式项目：阅读[宿主与插件架构](/zh/asgard/docs/architecture/)，分离业务插件和部署入口
 - 接入基础设施：按[配置](/zh/asgard/docs/configuration/)启用所需模块，再看[数据与异步任务](/zh/asgard/docs/infrastructure/)
 - 接入身份平台：先明确 API 的 issuer、audience 和租户边界，再看[安全与身份](/zh/asgard/docs/security/)

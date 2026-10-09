@@ -1,0 +1,44 @@
+host:
+  application:
+    name: ApiNotes
+    environment: Development
+    detailedErrors: true
+  kestrel:
+    endpoints:
+      http:
+        url: "http://127.0.0.1:5087"
+  auth:
+    enabled: false
+  swagger:
+    enabled: true
+    title: Notes API
+    version: v1
+    routePrefix: swagger
+  healthCheck:
+    enabled: true
+    path: /health
+    readyPath: /health/ready
+    livePath: /health/live
+  staticFiles:
+    enabled: false
+plugin:
+  enabled: true
+  plugins: []
+  scanDirectories: []
+  enableHotReload: false
+database:
+  enabled: true
+  provider: Sqlite
+  connectionString: "Data Source=notes.db"
+caching:
+  enabled: false
+messaging:
+  enabled: false
+job:
+  enabled: false
+logging:
+  minimumLevel: Information
+  console:
+    enabled: true
+  file:
+    enabled: false

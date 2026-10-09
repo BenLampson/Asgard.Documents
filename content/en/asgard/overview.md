@@ -10,6 +10,7 @@ Asgard is a modular application framework built on ASP.NET Core. The Yggdrasil h
 ## Start with your task
 
 - Build your first API: follow the [quick start](/en/asgard/docs/quick-start/) without a database, Redis, or RabbitMQ
+- Build business operations: follow the [complete CRUD API](/en/asgard/docs/api-development/) through SQLite, repository, service and four HTTP operations, then use [practical caching](/en/asgard/docs/cache/) to design source reads and invalidation
 - Organize a production application: use [host and plugin architecture](/en/asgard/docs/architecture/) to separate business modules from the deployment entry point
 - Add infrastructure: enable the modules in [configuration](/en/asgard/docs/configuration/), then read [data and background work](/en/asgard/docs/infrastructure/)
 - Connect an identity provider: define the API issuer, audience, and tenant boundary before following [security and identity](/en/asgard/docs/security/)
