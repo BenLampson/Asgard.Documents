@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import Image from "next/image";
+import { Brand } from "./Brand";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { Search, Github, X, Menu, ArrowUpRight } from "lucide-react";
@@ -110,8 +110,7 @@ export function Header({
           href={`/${locale}/`}
           aria-label="Asgard home"
         >
-          <Image src="/asgard-mark.svg" alt="" width={36} height={36} />
-          <strong>Asgard</strong>
+          <Brand />
         </Link>
         <nav
           className={mobile ? "global-nav expanded" : "global-nav"}
@@ -257,8 +256,7 @@ export function Footer({ locale }: { locale: Locale }) {
           href={`/${locale}/`}
           aria-label="Asgard home"
         >
-          <Image src="/asgard-mark.svg" alt="" width={64} height={64} />
-          <strong>Asgard</strong>
+          <Brand />
         </Link>
         <span>Knowledge for the next move.</span>
       </div>

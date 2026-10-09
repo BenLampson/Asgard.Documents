@@ -105,18 +105,27 @@ a:hover {
 }
 .wordmark {
   display: flex;
-  align-items: center;
   flex-shrink: 0;
-  text-align: center;
-  gap: 12px;
 }
 .wordmark:hover {
   text-decoration: none;
 }
-.wordmark strong {
-  font-size: 23px;
+.brand-lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  white-space: nowrap;
+}
+.brand-mark {
+  display: block;
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+}
+.brand-lockup strong {
+  font-size: 26px;
   font-weight: 800;
-  letter-spacing: -0.6px;
+  letter-spacing: -0.5px;
   line-height: 1.2;
 }
 .global-nav {
@@ -178,15 +187,16 @@ a:hover {
   align-items: center;
   justify-content: space-between;
 }
-.site-footer strong {
-  font-size: 42px;
-  font-weight: 800;
-  letter-spacing: -0.8px;
+.site-footer .brand-lockup strong {
+  font-size: 36px;
+}
+.site-footer .brand-mark {
+  width: 44px;
+  height: 44px;
 }
 .footer-wordmark {
   display: inline-flex;
   align-items: center;
-  gap: 16px;
 }
 .footer-wordmark:hover {
   text-decoration: none;
@@ -925,8 +935,15 @@ a:hover {
     height: 68px;
     gap: 18px;
   }
+  .wordmark .brand-lockup {
+    gap: 10px;
+  }
   .wordmark strong {
-    font-size: 19px;
+    font-size: 23px;
+  }
+  .wordmark .brand-mark {
+    width: 28px;
+    height: 28px;
   }
   .global-nav {
     display: none;
