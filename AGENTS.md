@@ -2,11 +2,11 @@
 
 ## Scope
 
-Maintain a current-release, bilingual documentation site. The latest user decision replaces the earlier baseline registry, historical-version pages, compatibility-route migration and legacy typed-content system. Do not reintroduce them.
+Maintain a current-release, bilingual documentation site. Keep historical registries, version pages, compatibility routes and legacy typed content out of the current site.
 
 ## Sources
 
-Current implementation in BenLampson/Asgard, BenLampson/Asgard.Heimdall and BenLampson/Asgard.Skills is authoritative. Verify public names, signatures, configuration, defaults, runtime wiring, versions and examples in the owning source before documenting them. Read relevant source repository instructions and Skills. Do not advertise planned or declared-but-unwired capabilities as shipped. Do not copy secrets into examples.
+Current implementation in BenLampson/Asgard, BenLampson/Asgard.Heimdall and BenLampson/Asgard.Skills is authoritative. Verify public names, signatures, configuration, defaults, runtime wiring, versions and examples in the owning source before documenting them. Document only capabilities wired into the current release. Do not copy secrets into examples.
 
 Use Chinese and English with the same slugs and technical meaning. Product documentation lives in `content/{zh,en}/{asgard,heimdall,skills}/*.md`; metadata is frontmatter. Navigation, search, Markdown and AI discovery derive from that content. Put source evidence links in each guide. Current product metadata is in `lib/products.json`.
 
@@ -18,4 +18,4 @@ Search must work against the generated content corpus. Agent context copy is loc
 
 ## Delivery
 
-Use npm and its lockfile. Run `npm run verify`, then real-browser checks of portal, all products, both locales, a narrow viewport, search, copy, context open/close and navigation. Preserve the Pen file and relevant assets. No push, PR, release or deployment unless the user asks. Old code is recoverable through local Git history; never purge unrelated repositories or services.
+Use npm and its lockfile. For site delivery, run `npm run verify`, then real-browser checks of portal, all products, both locales, a narrow viewport, search, copy, context open/close and navigation. Preserve the Pen file and relevant assets. No push, PR, release or deployment unless the user asks. Preserve unrelated repositories and services.
